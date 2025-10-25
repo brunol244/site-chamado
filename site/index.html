@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Desk - Novo Chamado</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="ticket-container">
+        
+        <header class="ticket-header">
+            <h1>GESTÃO Z</h1>
+            <p>Preencha os campos abaixo para abrir um novo chamado.</p>
+        </header>
+
+        <main class="ticket-body">
+            <form id="ticket-form">
+                
+                <div class="form-group">
+                    <label for="user-name">Seu Nome</label>
+                    <input type="text" id="user-name" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="ticket-summary">Assunto</label>
+                    <input type="text" id="ticket-summary" class="form-control" placeholder="Ex: Computador não liga" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="ticket-category">Setor</label>
+                    <select id="ticket-category" class="form-control" required>
+                        <option value="" disabled selected>-- Selecione uma categoria --</option>
+                        <option value="ti">TI</option>
+                        <option value="rh">RH</option>
+                        <option value="infra">Almoxarifado</option>
+                        <option value="financeiro">Departamento Pessoal</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ticket-priority">Prioridade</label>
+                    <select id="ticket-priority" class="form-control" required>
+                        <option value="baixa">Baixa</option>
+                        <option value="media" selected>Média</option>
+                        <option value="alta">Alta</option>
+                        <option value="urgente">Urgente</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ticket-description">Descrição Detalhada</label>
+                    <textarea id="ticket-description" class="form-control" placeholder="Descreva o problema em detalhes..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="submit-btn">Abrir Chamado</button>
+                </div>
+
+            </form>
+
+            <div id="confirmation-message" class="hidden">
+            </div>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
